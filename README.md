@@ -2,7 +2,7 @@
 ## Description
 
 This repository contains code for a pilot project that enables a user to navigate
-Virginia Woolf's _Mrs Dalloway_ and _The Yoyage Out_ spatially through a map. 
+Virginia Woolf's _Mrs Dalloway_ and _The Voyage Out_ spatially through a map. 
 
 Click to open the [Woolf Web Map](https://belisab.github.io/map-dot/)
  
