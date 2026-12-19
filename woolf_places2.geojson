@@ -1,0 +1,2885 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.138611,
+          51.508889
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Albany",
+        "query_name": "the Albany, Piccadilly, London, UK",
+        "matched_address": "",
+        "quote_count": 1,
+        "context": "... the crowd increased. Little Mr. Bowley, who had rooms in the [Albany] and was sealed with wax over the deeper sources of life ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1410021,
+          51.5071834
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Arlington Street",
+        "query_name": "Arlington Street, London, UK",
+        "matched_address": "Arlington Street, St. James's, Westminster, Mayfair, City of Westminster, Greater London, England, SW1A 1RA, United Kingdom",
+        "quote_count": 1,
+        "context": "... their young. Messages were passing from the Fleet to the Admiralty. [Arlington Street] and Piccadilly seemed to chafe the very air in the Park ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1883854,
+          51.5122764
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Bayswater",
+        "query_name": "Bayswater, London, UK",
+        "matched_address": "Bayswater, Poplar Place, Kensal Town, Bayswater, City of Westminster, Greater London, England, W2 4AS, United Kingdom",
+        "quote_count": 1,
+        "context": "... queer. Here was So-and-so in South Kensington; some one up in [Bayswater] and somebody else, say, in Mayfair. And she felt quite continuously ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1300259,
+          51.5189676
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Bedford Square",
+        "query_name": "Bedford Square, London, UK",
+        "matched_address": "Bedford Square, Bloomsbury, London Borough of Camden, Greater London, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... Only the other day, visiting a patient, Sir Somebody Something in [Bedford Square] there was no excuse; nothing whatever the matter, except the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1245721,
+          51.5007042
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Big Ben",
+        "query_name": "Big Ben, London, UK",
+        "matched_address": "Big Ben, Bridge Street, Westminster, Millbank, City of Westminster, Greater London, England, SW1A 2JR, United Kingdom",
+        "quote_count": 2,
+        "context": "... not quite so kind. It was precisely twelve o\u2019 clock; twelve by [Big Ben] whose stroke waswafted over the northern part of London; blent ...\n\n---\n\n... the other clock, the clock which always struck two minutes after [Big Ben] came shuffling in with its lap full of odds and ends, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1289635,
+          51.5210963
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Bloomsbury",
+        "query_name": "Bloomsbury, London, UK",
+        "matched_address": "Bloomsbury, London Borough of Camden, Greater London, England, WC1E 7HU, United Kingdom",
+        "quote_count": 1,
+        "context": "... difference to her), padding about a room in an hotel in [Bloomsbury] shaving, washing, continuing, as he took up cans, put down razors, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1470905,
+          51.5135348
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Bond Street",
+        "query_name": "Bond Street, London, UK",
+        "matched_address": "Bond Street, Globe Yard, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1K 5SN, United Kingdom",
+        "quote_count": 4,
+        "context": "... the cab. Did it matter then, she asked herself, walking towards [Bond Street] did it matter that she must inevitably cease completely; all this ...\n\n---\n\n... astonishing and rather solemn progress with the rest of them, up [Bond Street] this being Mrs. Dalloway; not even Clarissa any more; this being ...\n\n---\n\n... any more; this being Mrs. Richard Dalloway. Bond Street fascinated her; [Bond Street] early in the morning in the season; its flags flying; its ...\n\n---\n\n... either of them. Not a straw, she thought, going on up [Bond Street] to a shop where they kept flowers for her when she ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.050576,
+          50.8525934
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Bourton",
+        "query_name": "Beddingham, Sussex, UK",
+        "matched_address": "Beddingham, Glynde, Lewes, East Sussex, England, United Kingdom",
+        "quote_count": 10,
+        "context": "... her for liking him. She could remember scene after scene at [Bourton] furious; Hugh not, of course, his match in any way, but ...\n\n---\n\n... a ruby ring. Perhaps that summer she came to stay at [Bourton] walking in quite unexpectedly without a penny in her pocket, one ...\n\n---\n\n... room, to make the moon, which he detested, rise at [Bourton] on the terrace in the summer sky. \u201cTell me,\u201d he said, seizing ...\n\n---\n\n... room, the past he had been dreaming of. It was at [Bourton] that summer, early in the \u2019 nineties, when he was so passionately ...\n\n---\n\n... into tears! It was an extraordinary summer--all letters, scenes, telegrams--arriving at [Bourton] early in the morning, hanging about tillthe servants were up; ...\n\n---\n\n... changed in the slightest. There she was, mending herdress.... \u201cThinking of [Bourton] she said. \u201cHugh was at lunch,\u201d said Richard. She had met ...\n\n---\n\n... aunt who used to be so cross when she stayed at [Bourton]. Never should she forget running along the passage naked, and being ...\n\n---\n\n... kept on coming). They (all day she had been thinking of [Bourton] of Peter, of Sally), they would grow old. A thing there ...\n\n---\n\n... of it. And once she hadwalked on the terrace at [Bourton] was due to Richard; she had never been so happy. ...\n\n---\n\n... the day sank. Many a time had she gone, at [Bourton] when they were all talking, to look at the sky; or ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.3062875,
+          50.788658
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Brighton",
+        "query_name": "Brighton, East Sussex, UK",
+        "matched_address": "Brighton&Hove Buses Eastbourne Depot, St Anthony's Hill, Eastbourne, East Sussex, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... were changed. Mrs. Filmer would not be able to go to [Brighton] after all. There was no time to let Mrs. Williams know, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1488496,
+          51.5125808
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Brook Street",
+        "query_name": "Brook Street, London, UK",
+        "matched_address": "Brook Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1K 5EA, United Kingdom",
+        "quote_count": 3,
+        "context": "... herself unable to pass. Clarissa was suspended on one side of [Brook Street]; Sir John Buckhurst, the old Judge on the other, with the ...\n\n---\n\n... tissue which broke concussions, mitigated interruptions, and spread round the house in [Brook Street] a fine net where things lodged and were picked outaccurately, ...\n\n---\n\n... to say about her frocks! Ah dear, she remembered--it was Wednesday in [Brook Street]. Those kindgood fellows, Richard Dalloway, Hugh Whitbread, had gone this ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1430045,
+          51.5008349
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Buckingham Palace",
+        "query_name": "Buckingham Palace, London, UK",
+        "matched_address": "Buckingham Palace, Buckingham Gate, Victoria, City of Westminster, Greater London, England, SW1A 1AA, United Kingdom",
+        "quote_count": 3,
+        "context": "... Hugh Whitbread and all his colleagues, the gentlemen of England, that night in [Buckingham Palace]. And Clarissa, too, gave a party. She stiffened a little; so ...\n\n---\n\n... Hatfield; at Buckingham Palace. She had worn them at Hatfield; at [Buckingham Palace] descended on her, calm, content, as her needle, drawing the ...\n\n---\n\n... support. Not that she was weak; but she wanted support. As for [Buckingham Palace] (like an old prima donna facing the audienceall in white) ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.9999652,
+          17.1750495
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Burma",
+        "query_name": "Myanmar",
+        "matched_address": "\u1019\u103c\u1014\u103a\u1019\u102c",
+        "quote_count": 4,
+        "context": "... chair (Richard had seen to it). People who had known [Burma] in the 'seventies were always led up to her. Where had ...\n\n---\n\n... India--but here was Peter.\u201cCome and talk to Aunt Helena about [Burma] said Clarissa.And yet he had not had a word with ...\n\n---\n\n... But Clarissa had always beenfond of society.\u201cHe has been in [Burma] said Clarissa. Ah. She could not resist recalling what Charles Darwin ...\n\n---\n\n... it was forgotten now, her book on the orchids of [Burma] it went into three editions before 1870, she told Peter. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1391537,
+          52.1975846
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Cambridge",
+        "query_name": "Cambridge, Uk",
+        "matched_address": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... Striding, staring, he glared at the statue of the Duke of [Cambridge]. He had been sent down from Oxford--true. He had been a ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.991707,
+          61.0666922
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Canada",
+        "query_name": "Canada",
+        "matched_address": "Canada",
+        "quote_count": 2,
+        "context": "... them up with a fair prospect of doing well in [Canada]. She exaggerated. She had perhaps lost her sense of proportion. Emigration was ...\n\n---\n\n... she seemed, drowsy and heavy, to be commanding battalions marching to [Canada] and those good fellows walking across London, that territory of theirs, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1117642,
+          51.5181738
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Chancery Lane",
+        "query_name": "Chancery Lane, London, UK",
+        "matched_address": "Chancery Lane, High Holborn, Hatton Garden, Holborn, London Borough of Camden, Greater London, England, WC1V 7PP, United Kingdom",
+        "quote_count": 1,
+        "context": "... was quite different here from Westminster, she thought, getting off at [Chancery Lane]. It was so serious; it was so busy. In short, she ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9237067,
+          34.5412252
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "China",
+        "query_name": "China",
+        "matched_address": "\u4e2d\u56fd",
+        "quote_count": 1,
+        "context": "... single instances that no mathematical instrument, though capable of transmitting shocks in [China] could register the vibration; yet in its fulness rather formidable and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1307098,
+          51.5076791
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Cockspur Street",
+        "query_name": "Cockspur Street, London, UK",
+        "matched_address": "Cockspur Street, St. James's, Westminster, Covent Garden, City of Westminster, Greater London, England, SW1Y 5BL, United Kingdom",
+        "quote_count": 1,
+        "context": "... which the wind stirred as she walked past Dent\u2019s shop in [Cockspur Street] blew out with an enveloping kindness, a mournful tenderness, as of ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.140874,
+          51.5128767
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Conduit Street",
+        "query_name": "Conduit Street, UK, London",
+        "matched_address": "Conduit Street, Mayfair, Greater London, UK",
+        "quote_count": 1,
+        "context": "... hat by way of farewell, Richard turned atthe corner of [Conduit Street] eager, yes, very eager, to travel that spider\u2019s thread of attachment ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6607788,
+          50.7241405
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Devonshire",
+        "query_name": "Devon, UK",
+        "matched_address": "Devon, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... yellow butterflies. Always she went back to those fields down in [Devonshire] where she had jumped the brooks on Patty, her pony, with ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3051952,
+          51.5126553
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Ealing",
+        "query_name": "Ealing, London, UK",
+        "matched_address": "Ealing, Greater London, England, W5 5AW, United Kingdom",
+        "quote_count": 1,
+        "context": "... she ever made, alas, for Sally had now retired, living at [Ealing] and if ever I have a moment, thought Clarissa (but never ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1883749,
+          55.9533456
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Edinburgh",
+        "query_name": "Edinburgh, Scotland, UK",
+        "matched_address": "City of Edinburgh, Alba / Scotland, United Kingdom",
+        "quote_count": 2,
+        "context": "... Tube station--Maisie Johnson wanted to know. She was only up from [Edinburgh] two days ago. \u201cNot this way--over there!\u201d Rezia exclaimed, waving her ...\n\n---\n\n... and women, invalids most of them in Bath chairs--all seemed, after [Edinburgh] so queer. And Maisie Johnson, as she joined that gently trudging, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2649062,
+          52.5310214
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "England",
+        "query_name": "England, UK",
+        "matched_address": "England, United Kingdom",
+        "quote_count": 15,
+        "context": "... who was so simple, so impulsive, only twenty-four, without friends in [England] who had left Italy for his sake, a piece of ...\n\n---\n\n... and last time, be within speaking distance of the majesty of [England] of the enduring symbol of the state which will beknown ...\n\n---\n\n... oak leaves, Hugh Whitbread and all his colleagues, the gentlemen of [England] that night in Buckingham Palace. And Clarissa, too, gave a party. ...\n\n---\n\n... seemed to indicate the flowing corn and the manor houses of [England] and to return the frail hum ofthe motor wheels as ...\n\n---\n\n... the base of a statue praising duty, gratitude, fidelity, love of [England] is, thought Peter Walsh, beginning to keep step with them, ...\n\n---\n\n... dear to him as a personal possession; moments of pride in [England] in butlers; chow dogs; girls in their security. Ridiculous enough, still ...\n\n---\n\n... a fine summer morning? The amusing thing about coming back to [England] after five years, was the way it made, anyhow the first ...\n\n---\n\n... specimen of the public school type, she said. No country but [England] could have produced him. She was really spiteful, for some reason; ...\n\n---\n\n... no difference; he was furious! All this pother of coming to [England] and seeing lawyers wasn\u2019 tto marry her, but to prevent her ...\n\n---\n\n... the first to volunteer. He went to France to save an [England] which consisted almost entirely of Shakespeare\u2019s plays and Miss Isabel Pole ...\n\n---\n\n... and lived in Soho. It might be possible, Septimus thought, looking at [England] from the train window, as they left Newhaven; it might be ...\n\n---\n\n... professionals. Worshipping proportion, Sir William not only prospered himself but made [England] prosper, secluded her lunatics, forbade childbirth, penalised despair, made it impossible ...\n\n---\n\n... in whom he had confided, thought this absence of his in [England] ostensibly to see lawyers might serve to make Daisy reconsider, think ...\n\n---\n\n... summer time had taken place since Peter Walsh\u2019s last visit to [England]. The prolonged evening was new to him. It was inspiriting, rather. ...\n\n---\n\n... be of help, in short. For she never spoke of [England] but this isle of men, this dear, dear land, was in ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1338745,
+          51.5282865
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Euston",
+        "query_name": "Euston, London, UK",
+        "matched_address": "Euston, Eversholt Street, St Pancras, London Borough of Camden, Greater London, England, NW1 2DU, United Kingdom",
+        "quote_count": 1,
+        "context": "... the pavement and all along the Marylebone Road, and down towards [Euston] fertilising, leaving a dampstain. Still remembering how once in some primeval ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1117195,
+          51.5137279
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Fleet Street",
+        "query_name": "Fleet Street, London, UK",
+        "matched_address": "Fleet Street, Blackfriars, City of London, Greater London, England, EC4Y 1BD, United Kingdom",
+        "quote_count": 1,
+        "context": "... dinner. But what was the time?--where was a clock? She looked up [Fleet Street]. She walked just a little way towards St. Paul\u2019s, shyly, like ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8883335,
+          46.603354
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "France",
+        "query_name": "France",
+        "matched_address": "France",
+        "quote_count": 2,
+        "context": "... about with bunches of flowers, little presents; So-and-so was going to [France] have an air-cushion; a real drainon her strength; all that ...\n\n---\n\n... was one of the first to volunteer. He went to [France] to save an England which consisted almost entirely of Shakespeare\u2019s plays ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4478313,
+          51.1638175
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Germany",
+        "query_name": "Germany",
+        "matched_address": "Deutschland",
+        "quote_count": 1,
+        "context": "... the only happy days of her life had been spent in [Germany]! And after all, she could read history. She had had to ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9877132,
+          38.9953683
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Greece",
+        "query_name": "Greece",
+        "matched_address": "\u0395\u03bb\u03bb\u03ac\u03c2",
+        "quote_count": 1,
+        "context": "... half dead, had been picked by him in the fieldsof [Greece] \u201cCommunication is health; communication is happiness, communication--\u201d he muttered. \u201cWhat are you ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0045417,
+          51.4820845
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Greenwich",
+        "query_name": "Greenwich, London, UK",
+        "matched_address": "Greenwich, Greater London, England, SE10 9HF, United Kingdom",
+        "quote_count": 2,
+        "context": "... seemed to Mr. Bentley, vigorously rolling his strip of turf at [Greenwich] of man\u2019s soul; of his determination, thought Mr. Bentley, sweeping round ...\n\n---\n\n... grateful to Rigby andLowndes for giving one time ratified by [Greenwich] and this gratitude(so Hugh Whitbread ruminated, dallying there in front ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1483281,
+          51.521972
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Harley Street",
+        "query_name": "Harley Street, London, UK",
+        "matched_address": "Harley Street, East Marylebone, Marylebone, City of Westminster, Greater London, England, W1G 7AS, United Kingdom",
+        "quote_count": 4,
+        "context": "... green dress on her bed, and the Warren Smiths walked down [Harley Street]. Twelve was the hour of their appointment. Probably, Rezia thought, that ...\n\n---\n\n... acquiredby Sir William walking hospitals, catching salmon, begetting oneson in [Harley Street] by Lady Bradshaw, who caught salmon herself and took photographs scarcely ...\n\n---\n\n... into his. Sweet was her smile, swift her submission; dinner in [Harley Street] eight or nine courses, feeding ten or fifteen guests of ...\n\n---\n\n... relations of his victims. But Rezia Warren Smith cried, walking down [Harley Street] that she didnot like that man. Shredding and slicing, dividing and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2092,
+          51.7606
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Hatfield",
+        "query_name": "Hatfield House, Hetfordshire, UK",
+        "matched_address": "Hatfield House, Hatfield, Hertfordshire, UK",
+        "quote_count": 2,
+        "context": "... yet her dresses were never queer. You could wear them at [Hatfield] at Buckingham Palace. She had worn them at Hatfield; at Buckingham ...\n\n---\n\n... them at Hatfield; at Buckingham Palace. She had worn them at [Hatfield] at Buckingham Palace. Quiet descended on her, calm, content, as her ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1274061,
+          51.5079427
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Havelock",
+        "query_name": "Havelock Square, London, UK",
+        "matched_address": "Henry Havelock, Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 5DP, United Kingdom",
+        "quote_count": 1,
+        "context": "... edge of the pavement; and all the exalted statues, Nelson, Gordon, [Havelock] the black, the spectacular images of great soldiers stood looking ahead ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1543249,
+          51.5027264
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Hyde Park Corner",
+        "query_name": "Hyde Park Corner, London, UK",
+        "matched_address": "Hyde Park Corner, A4, Belgravia, City of Westminster, Greater London, England, SW1X 7LY, United Kingdom",
+        "quote_count": 1,
+        "context": "... own features stamped on the face of the populace. At [Hyde Park Corner] on a tub she stands preaching; shrouds herself in white and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6677428,
+          22.3511148
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "India",
+        "query_name": "India",
+        "matched_address": "India",
+        "quote_count": 22,
+        "context": "... out on to the terrace--PeterWalsh. He would be back from [India] one of these days, June or July, she forgot which, for ...\n\n---\n\n... he had married a woman met on the boat going to [India]! Never should she forget all that! Cold, heartless, a prude, he ...\n\n---\n\n... ran upstairs. \u201cShe will see me. After five years in [India], Clarissa will see me.\u201d \u201cWho can--what can,\u201d asked Mrs. Dalloway (thinking it ...\n\n---\n\n... thought; here she\u2019s been sitting all the time I\u2019 ve been in [India] mending herdress; playing about; going to parties; running to the ...\n\n---\n\n... rather dryly to Clarissa Dalloway; \u201cin love with a girl in [India]. He had deposited his garland. Clarissa could make what she would ...\n\n---\n\n... Oxford; next marrying the girl on the boat going out to [India] now the wife of a Major in the Indian Army--thank Heaven ...\n\n---\n\n... the plate-glasswindow of a motor-car manufacturer in Victoria Street. All [India] lay behind him; plains, mountains; epidemics of cholera; a district twice as ...\n\n---\n\n... strange, he thought, what a sentiment I have about that, disliking [India] and empire, and army as he did), there were moments when ...\n\n---\n\n... softness of the distances; the richness; the greenness; the civilisation, after [India] thought, strolling across the grass. This susceptibility to impressions had been ...\n\n---\n\n... formidable, a Goddess even now engaged--in the heat and sands of [India] the mud and swamp ofAfrica, the purlieus of London, wherever ...\n\n---\n\n... thing--how passionately Peter had been in love; been rejected; gone to [India] come a cropper; made a mess of things; and Richard Dalloway ...\n\n---\n\n... time came; the Labour Government she meant. \u201cAh, the news from [India] she cried. And then, as they stood in the hall taking ...\n\n---\n\n... and was hemmed in by trunks specially prepared for taking to [India] next got among the accouchement sets, and baby linen; through all ...\n\n---\n\n... joke with men. He was the best judge of cooking in [India]. He was a man. But not the sort of man ...\n\n---\n\n... because he wanted to ask Richard what they were doing in [India] conservative duffers. And what\u2019s being acted? And music.... Oh yes, and ...\n\n---\n\n... They used to be such friends. For at the mention of [India] or even Ceylon,her eyes (only one was glass) slowly deepened, ...\n\n---\n\n... over orchids and her own figure journeying in the \u2019sixties in [India] here was Peter.\u201cCome and talk to Aunt Helena about Burma,\u201d ...\n\n---\n\n... smalltalk, remembering nothing whatever about the flora or fauna of [India] had been there, of course; had stayed with three Viceroys; ...\n\n---\n\n... uncommonly fine fellows; but what atragedy it was--the state of [India]! The Prime Minister had just been telling her (old Miss Parry \u2026\n\n---\n\n... turned deferentially, he sitting four-square, authoritatively. They had been talking about [India]. There was nobody.The party\u2019s splendour fell to the floor, so ...\n\n---\n\n... last ten years. And Peter Walsh had gone off to [India] and she had heard vaguely that he had made an unhappy ...\n\n---\n\n... went on increasing in his experience. There was some one in [India]. He would like to tell Sally about her. He would like ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9794599,
+          52.865196
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Ireland",
+        "query_name": "Ireland",
+        "matched_address": "\u00c9ire / Ireland",
+        "quote_count": 1,
+        "context": "... plains, mountains; epidemics of cholera; a district twice as big as [Ireland] decisions he had come to alone--he, Peter Walsh; who was now ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.674297,
+          42.6384261
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Italy",
+        "query_name": "Italy",
+        "matched_address": "Italia",
+        "quote_count": 3,
+        "context": "... so impulsive, only twenty-four, without friends in England, who had left [Italy] for his sake, a piece of bone. The motor car with ...\n\n---\n\n... was she who suffered--but she had nobody to tell. Far was [Italy] and the white houses and the room where her sisters ...\n\n---\n\n... Their only chance was toescape, without letting Holmes know; to [Italy] anywhere, awayfrom Dr. Holmes. But Rezia could not understand him. Dr. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1991229,
+          51.4989948
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Kensington",
+        "query_name": "Kensington, London, UK",
+        "matched_address": "Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, W8 6NB, United Kingdom",
+        "quote_count": 5,
+        "context": "... Victoria (whom hecould remember in her horn spectacles driving through [Kensington] itswhite mound, its billowing motherliness; but he liked being ruled ...\n\n---\n\n... gone to callon Mr. Whittaker at his private house in [Kensington]. It was the hand of God, he said. The Lord had ...\n\n---\n\n... old man)? Then Miss Kilman took her to some church in [Kensington] and they had tea with a clergyman. She had lent her ...\n\n---\n\n... was over), \u201cMy grandfather kept an oil and colour shop in [Kensington].\" Miss Kilman made one feel so small. Miss Kilman took another cup ...\n\n---\n\n... back from the city having more power than single clergymen in [Kensington] than any of the books Miss Kilman had lent her, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0783044,
+          51.5132584
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Leadenhall Street",
+        "query_name": "Leadenhall Street, London, UK",
+        "matched_address": "Leadenhall Street, Leadenhall Market, Aldgate, City of London, Greater London, England, EC3A 3DH, United Kingdom",
+        "quote_count": 1,
+        "context": "... time, come to take up a post at her uncle\u2019s in [Leadenhall Street] and now walking through Regent\u2019s Park in the morning, this couple ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5437941,
+          53.7974185
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Leeds",
+        "query_name": "Leeds, UK",
+        "matched_address": "Leeds, West Yorkshire, England, LS1 6AL, United Kingdom",
+        "quote_count": 1,
+        "context": "... family business, and the boy has won a scholarship at [Leeds] the old lady (who is about his own age) has ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.112127,
+          51.5155852
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Lincoln's Inn",
+        "query_name": "Lincoln's Inn, London, UK",
+        "matched_address": "Lincoln's Inn, Quality Court, Blackfriars, City of London, Greater London, England, WC2A 1JE, United Kingdom",
+        "quote_count": 1,
+        "context": "... Oh the lawyers and solicitors, Messrs. Hooper and Grateley of [Lincoln\u2019s Inn] they were going to do it, he said. And he actually ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.112127,
+          51.5155852
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Lincoln's Inn ",
+        "query_name": "Lincoln's Inn, London, UK",
+        "matched_address": "Lincoln's Inn, Quality Court, Blackfriars, City of London, Greater London, England, WC2A 1JE, United Kingdom",
+        "quote_count": 1,
+        "context": "... to find somewhere to sit, till it was time for [Lincoln\u2019s Inn]--for Messrs. Hooper and Grateley. Where should he go? No matter. Up ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9166389,
+          53.3933411
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Liverpool",
+        "query_name": "Liverpool, UK",
+        "matched_address": "Liverpool, Liverpool City Region, England, United Kingdom",
+        "quote_count": 2,
+        "context": "... subterraneously, somehow to establish connections if it were only a birthplace [Liverpool] for example) in common orfriends of the same name; with ...\n\n---\n\n... was crowded; had changed in thirty years; that Mr. Morris preferred [Liverpool] that Mrs. Morris had been to the Westminster flower-show, and that ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1277653,
+          51.5074456
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "London",
+        "query_name": "London, UK",
+        "matched_address": "Greater London, England, United Kingdom",
+        "quote_count": 38,
+        "context": "... high singing of some aeroplane overhead was what she loved; life; [London] this moment of June. For it was the middle of June. ...\n\n---\n\n... as children. \u201cWhere are you off to?\u201d \u201cI love walking in [London] said Mrs. Dalloway. \u201cReally it\u2019s better than walking in the country.\u201d They ...\n\n---\n\n... that death ended absolutely? but that somehow in the streets of [London] on the ebb and flow of things, here, there, she survived, ...\n\n---\n\n... Septimus. Both seemed queer, Maisie Johnson thought. Everything seemed very queer. In [London] for the first time, come to take up a post ...\n\n---\n\n... nineteen and had got her way at last, to come to [London] and now how queer it was, this couple she had asked ...\n\n---\n\n... churches, St. Paul\u2019sand the rest till, on either side of [London] fields spread out and dark brown woods where adventurous thrushes hopping ...\n\n---\n\n... as usual. As a cloud crosses the sun, silence falls on [London] and falls on themind. Effort ceases. Time flaps on the ...\n\n---\n\n... principles; getting books sent out to them all the way from [London] to a peak in the Himalayas; reading science; reading philosophy. The ...\n\n---\n\n... he thought. And just because nobody yet knew he was in [London] except Clarissa, and the earth, after the voyage, still seemed an ...\n\n---\n\n... approved of. A splendid achievement in its own way, after all, [London] the season; civilisation. Coming as he did from a respectable Anglo-Indianfamily ...\n\n---\n\n... the domestic family life of the parks. Never had he seen [London] look so enchanting--the softness of the distances; the richness; the greenness; ...\n\n---\n\n... bedrooms, in their offices, walking the fields and the streets of [London] he had them; had left home, a mere boy, because of ...\n\n---\n\n... so, making a confidant of his little sister, had gone to [London] leaving an absurd note behind him, such as great men have ...\n\n---\n\n... has read later when the story of their struggles has become [London] has swallowed up many millions of young men called Smith; thought ...\n\n---\n\n... it, she said. She respected these Englishmen, and wanted to see [London] and the English horses, and the tailor-made suits, and could remember ...\n\n---\n\n... health (and he worked as hard as any man in [London] to the fact that he could always switch off from his ...\n\n---\n\n... Big Ben; whose stroke waswafted over the northern part of [London] blent with that of other clocks, mixed in a thin ethereal ...\n\n---\n\n... of India, the mud and swamp ofAfrica, the purlieus of [London] wherever in short the climate or the devil tempts men to ...\n\n---\n\n... himself this little tribute, for he had only to come to [London] and he met everybody at once; but greedy, one of the ...\n\n---\n\n... commanding battalions marching to Canada, and those good fellows walking across [London] that territory of theirs, that little bit of carpet, Mayfair. And they ...\n\n---\n\n... stretch andstretch, get thinner and thinner as they walked across [London] as if one\u2019s friends were attached to one\u2019s body, after lunching ...\n\n---\n\n... half forgotten; it was a miracle. Here he was walking across [London] to say to Clarissa in so many words that he ...\n\n---\n\n... stopped the traffic at once. He had no illusions about the [London] police. Indeed, he was collecting evidence of their malpractices; and those ...\n\n---\n\n... come.\u201d But why should she invite all the dull women in [London] to herparties? Why should Mrs. Marsham interfere? And there was ...\n\n---\n\n... thought. \u201cBut why should I ask all the dull women in [London] to my parties?\u201d saidClarissa. And if Mrs. Marsham gave a ...\n\n---\n\n... to lilies, and she had to go to parties, and [London] was so dreary compared with being alone in the country with ...\n\n---\n\n... and hours every day (she hardly ever saw him in [London] that helped the poor, her father did that, goodness knows,--if that ...\n\n---\n\n... there were ships, gulls, butterflies; they sat on a cliff. In [London] too, there they sat, and, half dreaming, came to her through ...\n\n---\n\n... back from the East--the efficiency, the organisation, the communal spirit of [London].Every cart or carriage of its own accord drew aside to ...\n\n---\n\n... from the top of a bus, for they used to explore [London] and bring back bags full of treasures from the Caledonian market--Clarissa ...\n\n---\n\n... pay for it, and strain, for they had been running about [London] all day shopping, sightseeing; and their natural curiosity, for they looked ...\n\n---\n\n... became inevitable. It was not very profound--only to the effect that [London] was crowded; had changed in thirty years; that Mr. Morris preferred ...\n\n---\n\n... sat. Peter Walsh sat there. One might fancy that day, the [London] day, was just beginning. Like a woman who had slipped off ...\n\n---\n\n... block of shops, I fade, she was beginning, I disappear, but [London] would have none of it, and rushed her bayonets into \u2026\n\n---\n\n... descent and the start, it seemed as if the whole of [London] were embarking in littleboats moored to the bank, tossing on ...\n\n---\n\n... on top of each other, embarrassed, laughing, words tumbled out--passing through [London] heard from Clara Haydon; what a chance ofseeing you! So ...\n\n---\n\n... or seen it between people\u2019s shoulders at dinner; seen it in [London] when she could not sleep. She walked to the window.It held, ...\n\n---\n\n... directly he had done what he had to do in [London]. And Clarissa had cared for him more than she had ever ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1043874,
+          51.5141693
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Ludgate Circus",
+        "query_name": "Ludgate Circus, London, UK",
+        "matched_address": "Ludgate Circus, Fleet Street, West Smithfield, Blackfriars, City of London, Greater London, England, EC4M 7LQ, United Kingdom",
+        "quote_count": 1,
+        "context": "... he thought and while he hesitated out flew the aeroplane over [Ludgate Circus] was strange; it was still. Not a sound was to ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1344491,
+          51.5043636
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Mall",
+        "query_name": "The Mall, London, UK",
+        "matched_address": "The Mall, St. James's, Westminster, Victoria, City of Westminster, Greater London, England, SW1Y 5AA, United Kingdom",
+        "quote_count": 4,
+        "context": "... her own fender in Pimlico, but keeping her eyes on the [Mall] while Emily Coates ranged over the Palace windows and thought of ...\n\n---\n\n... in his eyes. Abreeze flaunting ever so warmly down the [Mall] through the thin trees, past the bronze heroes, lifted some flag ...\n\n---\n\n... in his hand, Mr. Bowley gazed straight up. All down the [Mall] people were standing and looking up into the sky. As they ...\n\n---\n\n... sound boring into the ears of all people in the [Mall] in the Green Park, in Piccadilly, in Regent Street, in Regent\u2019s ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2324547,
+          53.4424618
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Manchester",
+        "query_name": "Manchester, UK",
+        "matched_address": "Manchester, Greater Manchester, England, United Kingdom",
+        "quote_count": 5,
+        "context": "... Walk,--married a rich man and lived in a large house near [Manchester]. Somebody who had written him a long, gushing letterquite lately ...\n\n---\n\n... a rich man and live in a large house near [Manchester] the wild, the daring, the romantic Sally! But of all that ancient ...\n\n---\n\n... Suez Canal, but she, withone gardener in a suburb near [Manchester] had beds of them, positively beds! Now all that Clarissa had ...\n\n---\n\n... beso sharp). He must come and stay with them in [Manchester]. That is all very true, he said. All very true. He ...\n\n---\n\n... said. She had two small children. They must all come to [Manchester], said Sally--he must promise before they left.There\u2019s Elizabeth, he said, she ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3819699,
+          51.3878174
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Margate",
+        "query_name": "Margate, Kent, UK",
+        "matched_address": "Margate, Thanet, Kent, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... It soared and shot. She always went on the sea at [Margate] not out o\u2019sight of land, but she had no patience ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1896346,
+          45.4641943
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Milan",
+        "query_name": "Milan",
+        "matched_address": "Milano, Rodano, Milano, Lombardia, Italia",
+        "quote_count": 5,
+        "context": "... few ugly flowers stuck in pots! \u201cFor you should see the [Milan] gardens,\u201d she said aloud. But to whom? There was nobody. Her ...\n\n---\n\n... she said how she was his wife, married years ago in [Milan] his wife, and would never, never tell that he was ...\n\n---\n\n... comfort her--but why should she be exposed? Why not left in [Milan]? Why tortured? Why? Slightly waved by tears the broad path, the ...\n\n---\n\n... watched them explode with indifference. When peace came he was in [Milan] billeted in the house of an inn keeper with a courtyard, flowers ...\n\n---\n\n... it: to be alone forever. That was the doom pronounced in [Milan] when he came into the room and saw them cutting ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.189635,
+          45.46419
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Milan",
+        "query_name": "Milan, Italy",
+        "matched_address": "Milano, Rodano, Milano, Lombardia, Italia",
+        "quote_count": 5,
+        "context": "... few ugly flowers stuck in pots! \u201cFor you should see the [Milan] gardens,\u201d she said aloud. But to whom? There was nobody. Her ...\n\n---\n\n... she said how she was his wife, married years ago in [Milan] his wife, and would never, never tell that he was ...\n\n---\n\n... comfort her--but why should she be exposed? Why not left in [Milan]? Why tortured? Why? Slightly waved by tears the broad path, the ...\n\n---\n\n... watched them explode with indifference. When peace came he was in [Milan] billeted in the house of an inn keeper with a courtyard, flowers ...\n\n---\n\n... it: to be alone forever. That was the doom pronounced in [Milan] when he came into the room and saw them cutting ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0483875,
+          50.7945315
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Newhaven",
+        "query_name": "Newhaven, East Sussex, UK",
+        "matched_address": "Newhaven, South Heighton, Lewes, East Sussex, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... thought, looking at England from the train window, as they left [Newhaven] it might be possible that the world itself is without meaning. At ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0,
+          52.666667
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Norfolk",
+        "query_name": "Norfolk, UK",
+        "matched_address": "Norfolk, England, United Kingdom",
+        "quote_count": 4,
+        "context": "... (to do Richard justice he would have been happier farming in [Norfolk]). She made her drawing-room a sort of meeting-place; she had a ...\n\n---\n\n... improvement in public shelters was one; the protectionof owls in [Norfolk] another; servant girls had reason to be gratefulto him; and ...\n\n---\n\n... traffic slackened, andsingle carts rattled carelessly down half-empty streets. In [Norfolk] which Richard Dalloway was half thinking, a soft warm wind ...\n\n---\n\n... it that some Mongolhad been wrecked on the coast of [Norfolk] (as Mrs. Hilbery said), had mixed with the Dalloway ladies, perhaps, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2578499,
+          51.7520131
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Oxford",
+        "query_name": "Oxford, UK",
+        "matched_address": "Oxford, Oxfordshire, England, United Kingdom",
+        "quote_count": 3,
+        "context": "... Peter had been fooled like that; first getting sent down from [Oxford] next marrying the girl on the boat going out to India; ...\n\n---\n\n... of the Duke of Cambridge. He had been sent down from [Oxford]. He had been a Socialist, in some sense afailure--true. Still ...\n\n---\n\n... book written by a man he used to know at [Oxford]. And if he did retire, that\u2019s what he\u2019d do--write books. He ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3483915,
+          48.8534951
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Paris",
+        "query_name": "Paris, France",
+        "matched_address": "Paris, \u00cele-de-France, France m\u00e9tropolitaine, France",
+        "quote_count": 2,
+        "context": "... He brushed surfaces; the dead languages, the living, life in Constantinople, [Paris], Rome; riding, shooting, tennis, it had beenonce. The malicious asserted ...\n\n---\n\n... and Nancy, dressed at enormous expense by the greatest artists in [Paris] stood there looking as if her body had merely put forth, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1387944,
+          51.5084151
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Piccadilly",
+        "query_name": "Piccadilly, London, UK",
+        "matched_address": "Piccadilly, St. James's, Westminster, Mayfair, City of Westminster, Greater London, England, W1J 9EU, United Kingdom",
+        "quote_count": 6,
+        "context": "... were passing from the Fleet to the Admiralty. Arlington Street and [Piccadilly] seemed to chafe the very air in the Park and lift ...\n\n---\n\n... gates. She stood for a moment, looking at the omnibuses in [Piccadilly] would not say of any one in the world now ...\n\n---\n\n... its blinds drawn and an air of inscrutable reserve proceeded towards [Piccadilly] still gazed at, still ruffling the faces on both sides of ...\n\n---\n\n... the passing caras it sunk grazed something very profound. Gliding across [Piccadilly] the car turned down St. James\u2019s Street. Tall men, men of ...\n\n---\n\n... of all people in the Mall, in the Green Park, in [Piccadilly] in Regent Street, in Regent\u2019s Park, and the bar of smoke ...\n\n---\n\n... waistcoats. He was a buccaneer. On and on she went, across [Piccadilly] and up Regent Street, ahead of him, her cloak, her gloves, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0502796,
+          50.8578595
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Portsmouth",
+        "query_name": "Portsmouth Hampshire, UK",
+        "matched_address": "C&G Building Contractors (UK)Ltd, London Road, Widley, Purbrook, Havant, Hampshire, England, PO7 5AT, United Kingdom",
+        "quote_count": 1,
+        "context": "... for half a dozen years, he had been doing badly in [Portsmouth]. Lady Bruton herself preferred Richard Dalloway, who arrived at the nextmoment. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1158589,
+          51.3388112
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Purley",
+        "query_name": "Purley, London, UK",
+        "matched_address": "Purley, London Borough of Croydon, Greater London, England, CR8 2FQ, United Kingdom",
+        "quote_count": 1,
+        "context": "... thing nor the other, might end with a house at [Purley] and a motor car, or continue renting apartments in back streets ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1537641,
+          51.5301326
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Regent Park",
+        "query_name": "Regent's Park, London, UK",
+        "matched_address": "The Regent's Park, Marylebone, City of Westminster, Greater London, England, NW1 4NR, United Kingdom",
+        "quote_count": 1,
+        "context": "... Smith, sitting by her husband\u2019s side on a seat in [Regent\u2019s Park] in the Broad Walk, looked up. \u201cLook, look, Septimus!\u201d she cried. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1464,
+          51.5235
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Regent Park Tube station",
+        "query_name": "Regent's Park Underground Station, London, UK",
+        "matched_address": "Regent's Park tube station, London, UK",
+        "quote_count": 2,
+        "context": "... to look at? A few sheep. That was all. The way to [Regent Park Tube station]--could they tell her the way toRegent\u2019s Park ...\n\n---\n\n... an ancient spring spouting from the earth; which issued, just opposite [Regent Park Tube station] from a tall quivering shape, like a funnel, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1408915,
+          51.5134237
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Regent Street",
+        "query_name": "Regent Street, London, UK",
+        "matched_address": "Regent Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1B 4NF, United Kingdom",
+        "quote_count": 2,
+        "context": "... people in the Mall, in the Green Park, in Piccadilly, in [Regent Street] in Regent\u2019s Park, and the bar of smoke curved behind and ...\n\n---\n\n... a buccaneer. On and on she went, across Piccadilly, and up [Regent Street] ahead of him, her cloak, her gloves, her shoulders combining with ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4829321,
+          41.8933203
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Rome",
+        "query_name": "Rome, Italy",
+        "matched_address": "Roma, Roma Capitale, Lazio, Italia",
+        "quote_count": 1,
+        "context": "... brushed surfaces; the dead languages, the living, life in Constantinople, Paris, [Rome] riding, shooting, tennis, it had beenonce. The malicious asserted that ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1223,
+          51.5197
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Russell Square",
+        "query_name": "Russell Square, London, UK",
+        "matched_address": "Russell Square, Bloomsbury, London Borough of Camden, London, UK",
+        "quote_count": 1,
+        "context": "... eye. It was not beauty pure and simple--Bedford Place leading into [Russell Square]. It was straightness and emptiness of course; the symmetry of a ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Russia",
+        "query_name": "Russia",
+        "matched_address": "\u0420\u043e\u0441\u0441\u0438\u044f",
+        "quote_count": 1,
+        "context": "... But she would think of something else; she would think of [Russia] until she reached the pillar-box. How nice it must be, she ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1331587,
+          51.5114248
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Shaftesbury Avenue",
+        "query_name": "Shaftesbury Avenue, London, UK",
+        "matched_address": "Shaftesbury Avenue, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, W1D 7EH, United Kingdom",
+        "quote_count": 2,
+        "context": "... knew people. But she said, sitting on the bus going up [Shaftesbury Avenue] she felt herself everywhere; not \u201chere, here, here\u201d; and she tapped ...\n\n---\n\n... of the seat; but everywhere. She waved her hand, going up [Shaftesbury Avenue]. She was all that. So that to know her, or any ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.991639,
+          -28.8166236
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "South Africa",
+        "query_name": "South Africa",
+        "matched_address": "South Africa",
+        "quote_count": 2,
+        "context": "... and asking Miss Brush, Lady Bruton\u2019s secretary, after her brother in [South Africa] for some reason, Miss Brush, deficient though she was in ...\n\n---\n\n... resented that she said \u201cThank you, he\u2019s doing very well in [South Africa] when, for half a dozen years, he had been doing badly ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1831368,
+          51.4955817
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "South Kensington",
+        "query_name": "South Kensington, London, UK",
+        "matched_address": "South Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, SW7 4SD, United Kingdom",
+        "quote_count": 1,
+        "context": "... called life? Oh, it was very queer. Here was So-and-so in [South Kensington] some one up in Bayswater; and somebody else, say, in Mayfair. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1377553,
+          51.5045329
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "St. James\u2019s",
+        "query_name": "St James's Palace, London, UK",
+        "matched_address": "Saint James's Palace, Pall Mall, St. James's, Westminster, Victoria, City of Westminster, Greater London, England, SW1A 1AH, United Kingdom",
+        "quote_count": 1,
+        "context": "... eye upon her, discouraging an old Irishwoman\u2019s loyalty. The sentries at [St. James\u2019s] saluted; Queen Alexandra\u2019s policeman approved. A small crowd meanwhile had gathered at ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.133165,
+          51.5031295
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "St. James\u2019s Park",
+        "query_name": "St James's Park, London, UK",
+        "matched_address": "St. James's Park, Victoria, City of Westminster, Greater London, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... hostess, he said. So she would still find herself arguing in [St. James\u2019s Park] still making out that she had been right--and she had too--not ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0984506,
+          51.5137872
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "St. Paul\u2019s",
+        "query_name": "St Paul's Cathedral, London, UK",
+        "matched_address": "St Paul's Cathedral, St Paul's Churchyard, West Smithfield, Blackfriars, City of London, Greater London, England, EC4M 8AD, United Kingdom",
+        "quote_count": 1,
+        "context": "... all the masts; over the little island of grey churches, [St. Paul\u2019s] and the rest till, on either side of London, fields ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2,
+          51.75
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Stroud",
+        "query_name": "Stroud, Gloucestershire, UK",
+        "matched_address": "Stroud, Gloucestershire, England, UK",
+        "quote_count": 1,
+        "context": "... unwashed; because he could see no future for a poet in [Stroud] and so, making a confidant of his little sister, had gone ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3414524,
+          51.2715316
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Surrey",
+        "query_name": "Surrey, UK",
+        "matched_address": "Surrey, England, United Kingdom",
+        "quote_count": 3,
+        "context": "... But there they were mistaken. Sir William had a friend in [Surrey] where they taught, what Sir William frankly admitted was a difficult ...\n\n---\n\n... society, which, he remarked very quietly, would take care, down in [Surrey] that these unsocial impulses, bred more than anything by the lack ...\n\n---\n\n... felt for a copper to buy a paper and read about [Surrey] and Yorkshire--he had held out that copper millions of times. Surrey ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1283555,
+          51.5074204
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Trafalgar Square",
+        "query_name": "Trafalgar Square, London, UK",
+        "matched_address": "Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 5DX, United Kingdom",
+        "quote_count": 2,
+        "context": "... wrong window. But she\u2019s extraordinarily attractive, he thought, as, walking across [Trafalgar Square] in the direction of the Haymarket, came a young woman ...\n\n---\n\n... carnation he had seen her wear as she came across [Trafalgar Square] burning again in his eyes and making her lips red. But \u2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1405865,
+          51.50184
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Victoria",
+        "query_name": "Victoria Memorial, London, UK",
+        "matched_address": "Victoria Memorial, Queens Gardens, Westminster, Victoria, City of Westminster, Greater London, England, SW1A 1AA, United Kingdom",
+        "quote_count": 1,
+        "context": "... looked at the Palace itself with the flag flying; at [Victoria] on her mound, admired her shelves of running water, her geraniums; ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1438468,
+          51.4966731
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Victoria Street",
+        "query_name": "Victoria Street, London, UK",
+        "matched_address": "Victoria Street, Victoria, City of Westminster, Greater London, England, SW1E 5ND, United Kingdom",
+        "quote_count": 3,
+        "context": "... himself, reflected in the plate-glasswindow of a motor-car manufacturer in [Victoria Street]. All India lay behind him; plains, mountains; epidemics of cholera; a \u2026\n\n---\n\n... to subdue this turbulent and painful feeling as she walked down [Victoria Street]. She prayed to God. She could not help being ugly; she ...\n\n---\n\n... the Rev. Edward Whittaker, and Elizabeth too. And Elizabeth waited in [Victoria Street] for an omnibus. It was so niceto be out of ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1716372,
+          51.4968838
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Victoria and Albert Museum",
+        "query_name": "Victoria and Albert Museum, London, UK",
+        "matched_address": "Victoria and Albert Museum, Cromwell Road, Brompton, Royal Borough of Kensington and Chelsea, Greater London, England, SW7 2RL, United Kingdom",
+        "quote_count": 1,
+        "context": "... married five years. They went to the Tower together; to the [Victoria and Albert Museum]; stood in the crowd to see the King ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1265398,
+          51.5004439
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Westminster",
+        "query_name": "Westminster, London, UK",
+        "matched_address": "Westminster, Millbank, City of Westminster, Greater London, England, SW1P 3JX, United Kingdom",
+        "quote_count": 8,
+        "context": "... one does know people who live next door to one in [Westminster] a touch of the bird about her, of the jay, blue-green, ...\n\n---\n\n... seeing him, waiting to cross, very upright. For having lived in [Westminster] many years now? over twenty,--one feels even in the midst of ...\n\n---\n\n... between himself and Clarissa; he would go straight to her, in [Westminster] he wanted to come in holding something. Flowers? Yes, flowers, since ...\n\n---\n\n... setting off with his greatbunch held against his body to [Westminster] to say straight out in so many words (whatever she might ...\n\n---\n\n... Mr. Morris preferred Liverpool; that Mrs. Morris had been to the [Westminster] flower-show, and that they had all seen the Prince of Wales. ...\n\n---\n\n... his eyes still a little hawklike; he tripped through London, towards [Westminster] observing. Was everybody dining out, then? Doors were being opened here ...\n\n---\n\n... was so hot that people stood about talking. And here in [Westminster] was a retired Judge, presumably, sitting four square at his house ...\n\n---\n\n... of her own in it, thiscountry sky, this sky above [Westminster]. She parted the curtains; shelooked. Oh, but how surprising!--in the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1394181,
+          51.4958266
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Westminster Cathedral",
+        "query_name": "Westminster Cathedral, London, UK",
+        "matched_address": "Westminster Cathedral, Francis Street, Westminster, Victoria, City of Westminster, Greater London, England, SW1P 1QW, United Kingdom",
+        "quote_count": 1,
+        "context": "... looking-glass; and at last came out into the street. The tower of [Westminster Cathedral] rose in front of her, the habitation of God. In the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1262446,
+          51.503708
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Whitehall",
+        "query_name": "Whitehall, London, UK",
+        "matched_address": "Whitehall, Westminster, Covent Garden, City of Westminster, Greater London, England, SW1A 2AG, United Kingdom",
+        "quote_count": 4,
+        "context": "... not dead! I am not old, he cried, and marched up [Whitehall] as if there rolled down to him, vigorous, unending, his future. He ...\n\n---\n\n... as it overtook him drummed his thoughts, strict in step, up [Whitehall] without his doing. Boys in uniform, carrying guns, marched with their ...\n\n---\n\n... arrogant in between, and then rushing insolently all sails spread up [Whitehall] did Elizabeth give one thought to poor Miss Kilman who ...\n\n---\n\n... Stores. And now it waslike riding, to be rushing up [Whitehall] and to each movement of the omnibus the beautiful body in ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5341236,
+          51.5070563
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Windsor",
+        "query_name": "Windsor, Berkshire, UK",
+        "matched_address": "Windsor House Stables, Upper Lambourn, Lambourn, West Berkshire, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... asked Peter. He blacked the King\u2019s boots or counted bottles at [Windsor], Peter told her. Peter kept his sharp tongue still! But Sally ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.38525,
+          53.9825271
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "Yorkshire",
+        "query_name": "Yorkshire, UK",
+        "matched_address": "Yorkshire, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... a copper to buy a paper and read about Surrey and [Yorkshire] had held out that copper millions of times. Surrey was all ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2546962,
+          51.7540615
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Bodleian",
+        "query_name": "Bodleian Library, Oxford, UK",
+        "matched_address": "Bodleian Library, Radcliffe Square, City Centre, Oxford, Oxfordshire, England, OX1 4AJ, United Kingdom",
+        "quote_count": 1,
+        "context": "... took up cans, put down razors, to poke about in [the Bodleian] and get at the truth about one or two little ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1496,
+          51.53
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Broad Walk",
+        "query_name": "Broad Walk, Regent's Park, London, UK",
+        "matched_address": "",
+        "quote_count": 1,
+        "context": "... she knew; and now all these people (for she returned to [the Broad Walk] the stone basins, the prim flowers, the old men and women, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1430045,
+          51.5008349
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Buckingham Palace",
+        "query_name": "Buckingham Palace, London, UK",
+        "matched_address": "Buckingham Palace, Buckingham Gate, Victoria, City of Westminster, Greater London, England, SW1A 1AA, United Kingdom",
+        "quote_count": 1,
+        "context": "... stood there apologising for his wife who had caught cold at [the Buckingham Palace] garden party. She could see Peter out of the tail of ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1385303,
+          51.5247178
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Euston Road",
+        "query_name": "Euston Road, London, UK",
+        "matched_address": "Warren Street, Euston Road, Fitzrovia, London Borough of Camden, Greater London, England, W1T 5PE, United Kingdom",
+        "quote_count": 1,
+        "context": "... usual seeds, which all muddled up (in a room off [the Euston Road]) made him shy, and stammering, made him anxious to improve himself, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1429437,
+          51.5066244
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Green Park",
+        "query_name": "Green Park , London, UK",
+        "matched_address": "Green Park, Piccadilly, St. James's, Mayfair, City of Westminster, Greater London, England, W1J 8HY, United Kingdom",
+        "quote_count": 1,
+        "context": "... thousand pities never to say what one feels, hethought, crossing [the Green Park] and observing with pleasure how in the shade of the trees ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1608211,
+          51.5215997
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Marylebone Road",
+        "query_name": "Marylebone Road, London, UK",
+        "matched_address": "Marylebone Road, Marylebone, City of Westminster, Greater London, England, NW1 5PL, United Kingdom",
+        "quote_count": 1,
+        "context": "... streamed away in rivulets over the pavement and all along [the Marylebone Road] and down towards Euston, fertilising, leaving a dampstain. Still remembering how ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1135454,
+          51.5129935
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Strand",
+        "query_name": "The Strand, London, UK",
+        "matched_address": "Strand, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2R 1DP, United Kingdom",
+        "quote_count": 1,
+        "context": "... lead straight to the larder. For no Dalloways came down [the Strand] daily; she was a pioneer, a stray, venturing, trusting. In many ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1101544,
+          51.502459
+        ]
+      },
+      "properties": {
+        "novel": "Mrs Dalloway",
+        "place": "the Waterloo Road",
+        "query_name": "Waterloo Road, London, UK",
+        "matched_address": "Waterloo Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8SB, United Kingdom",
+        "quote_count": 1,
+        "context": "... flame infinitely ethereal and insubstantial over Miss Pole; Antony and Cleopatra; and [the Waterloo Road]. He thought her beautiful, believed her impeccably wise; dreamed of her, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.162908,
+          51.5176213
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "23 Brown Street, Mayfair",
+        "query_name": "23 Brown Street, Mayfair, London, UK",
+        "matched_address": "23, Brown Street, Marylebone, City of Westminster, Greater London, England, W1H 5UL, United Kingdom",
+        "quote_count": 1,
+        "context": "... On it she read, \u201cMr. and Mrs. Richard Dalloway, [23 Browne Street, Mayfair].\" Richard Dalloway,\u201d continued Vinrace, \u201cseems to be a gentleman who thinks ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5648163,
+          50.8545384
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Arundel",
+        "query_name": "Arundel, West Sussex, UK",
+        "matched_address": "Arundel, Arun, West Sussex, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... them. They rose and leant over the rail. \u201cIt might be [Arundel] or Windsor,\u201d Mr. Flushing continued, \u201cif you cut down that bush ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3596963,
+          51.3813864
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Bath",
+        "query_name": "Bath, Somerset, UK",
+        "matched_address": "Bath, Bath and North East Somerset, West of England, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... put it out in the shrubbery\u2014she had a big house near [Bath]\". They began moving slowly across the hall, when they were stopped ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2910167,
+          51.7160588
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Boars Hill",
+        "query_name": "Boars Hill, Oxfordshire, UK",
+        "matched_address": "Boars Hill, Wootton, South Hinksey, Vale of White Horse, Oxfordshire, England, OX1 5JE, United Kingdom",
+        "quote_count": 1,
+        "context": "... best view in the world in my opinion is that from [Boars Hill] on a fine day\u2014it must be a fine day, mark you\u2014A ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8692035,
+          19.054999
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Bombay",
+        "query_name": "Mumbai, India",
+        "matched_address": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+        "quote_count": 1,
+        "context": "... pass the susceptible years of youth in a railway station in [Bombay], he had seen only coloured women, military women, official women; and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5816622,
+          51.4430141
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Bristol",
+        "query_name": "Bristol, UK",
+        "matched_address": "City of Bristol, West of England, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... miniature, cups stamped floridly with the arms of the city of [Bristol] hair-pin boxes crusted with shamrock, antelopes\u2019 heads in coloured plaster, together with ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9181532,
+          54.3151594
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Britain",
+        "query_name": "Great Britain",
+        "matched_address": "Great Britain, United Kingdom",
+        "quote_count": 1,
+        "context": "... Sir Walter should take her husband\u2019s mind off the guns of [Britain] and divert him in an exquisite, quaint, sprightly, and slightly ridiculous ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1148023,
+          51.4633914
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Brixton",
+        "query_name": "Brixton, London, UK",
+        "matched_address": "Brixton, London Borough of Lambeth, Greater London, England, SW9 8BH, United Kingdom",
+        "quote_count": 1,
+        "context": "... column all his days, and trotting back to his villa at [Brixton] with some old pug dog he worships, and a dreary little ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2025961,
+          51.5450493
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Brondesbury",
+        "query_name": "Brondesbury, London, UK",
+        "matched_address": "Brondesbury, Gladstone Mews, Queen's Park, London Borough of Brent, Greater London, England, NW6 7XX, United Kingdom",
+        "quote_count": 1,
+        "context": "... the age of eighty, Mr. Joshua Harris of Eeles Park, [Brondesbury] had a son,\u201d said Hirst. \u201c. . . The famished animal, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1627816,
+          51.5170109
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Brown Street",
+        "query_name": "Brown Street, Mayfair, London, UK",
+        "matched_address": "Brown Street, Marylebone, City of Westminster, Greater London, England, W1H 5UL, United Kingdom",
+        "quote_count": 1,
+        "context": "... delightful. For an instant she saw herself in her drawing-room in [Browne Street] with a Plato open on her knees\u2014Plato in the original Greek. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3887904,
+          -34.6095579
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Buenos Aires",
+        "query_name": "Buenos Aires, Argentina",
+        "matched_address": "Buenos Aires, Comuna 1, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+        "quote_count": 1,
+        "context": "... Although Mr. Vinrace possessed ten ships, regularly plying between London and [Buenos Aires], not one of them was bidden to investigate the great ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1391537,
+          52.1975846
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Cambridge",
+        "query_name": "Cambridge, UK",
+        "matched_address": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+        "quote_count": 20,
+        "context": "... and Mr. Ambrose were oblivious of all tumult; they were in [Cambridge] and it was probably about the year 1875. \u201cThey\u2019re old friends,\u201d said ...\n\n---\n\n... \u201cthat I shall never forget the Antigone. I saw it at [Cambridge] years ago, and it\u2019s haunted me ever since. Don\u2019t you ...\n\n---\n\n... everybody else, if they hadn\u2019 t got swallowed up by Oxford or [Cambridge] or some such place, and been made cranks of. The man\u2019s ...\n\n---\n\n... my dear! Who is Ambrose?\u201d \u201cI gather that he was a [Cambridge] don; lives in London now, and edits classics.\u201d \u201cDid you ever see ...\n\n---\n\n... money enough to do no work, and that he had left [Cambridge] after two terms owing to a difference with the authorities, and ...\n\n---\n\n... the facts,\u201d Hirst put in. \u201cI was educated at Winchester and [Cambridge] which I had to leave after a time. I have done ...\n\n---\n\n... had no taste for music, and a few dancing lessons at [Cambridge] had only put him into possession of the anatomy of a ...\n\n---\n\n... go to the bar, or I must stay on in [Cambridge] course, there are obvious drawbacks to each, but the arguments certainly ...\n\n---\n\n... but the arguments certainly do seem to me in favour of [Cambridge]. This kind of thing!\u201d hewaved his hand at the crowded ...\n\n---\n\n... she is in many waysso deplorable. . . . At [Cambridge] of course, I should inevitably become the most important man in ...\n\n---\n\n... in the place, but there are other reasons why I dread [Cambridge] he ceased. \u201cAre you finding me a dreadful bore?\u201d he asked. ...\n\n---\n\n... from Hewet, he proceeded to think about himself, about science, about [Cambridge] about the Bar, about Helen and what she thought of him, ...\n\n---\n\n... St. John exclaimed, \u201cDamn! Damn everything! Damn everybody!\u201d he added. \u201cAt [Cambridge] there are people to talk to.\u201d \u201cAt Cambridge there are people ...\n\n---\n\n... have you settled what you\u2019re going to do\u2014is it to be [Cambridge] or the Bar?\u201d He pursed his lips, but made no immediate ...\n\n---\n\n... who lived in an old windmill six miles out of [Cambridge]. He lived the perfect life, according to St. John, very lonely, ...\n\n---\n\n... lay his case before Mrs. Ambrose. Should he stay on at [Cambridge] or should he go to the Bar? One day he thought ...\n\n---\n\n... Helen listened attentively. At last, without any preface, she pronounced her decision. \u201cLeave [Cambridge] and go to the Bar,\u201d she said. He pressed her ...\n\n---\n\n... without a discussion as to whether he\u2019s to stay onat [Cambridge] or to go to the Bar. It\u2019s his career\u2014his sacred ...\n\n---\n\n... idea\u2014the idea of being a gentleman. He manages to exist at [Cambridge] on a hundred pounds a year. He has a coat; ...\n\n---\n\n... be rooted in the bowels of the earth. But at [Cambridge], I can remember, there were times when one fell into ridiculous ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1003062,
+          51.3736962
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Croydon",
+        "query_name": "Croydon, London, UK",
+        "matched_address": "Croydon, Greater London, England, CR9 1PD, United Kingdom",
+        "quote_count": 1,
+        "context": "... my hero, and they live in a snug little villa outside [Croydon] in which town he is set up as a house ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6607788,
+          50.7241405
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Devonshire",
+        "query_name": "Devon, UK",
+        "matched_address": "Devon, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... the worst of living in the country. We live in [Devonshire] the loveliest place in the world. Only\u2014it\u2019s always difficult at home ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3447323,
+          50.7968369
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Dorsetshire",
+        "query_name": "Dorset, UK",
+        "matched_address": "Dorset, England, United Kingdom",
+        "quote_count": 2,
+        "context": "... allow any one to travel until they had visited Kent and [Dorsetshire] for the hops, and Dorsetshire for its old stone cottages. There ...\n\n---\n\n... dance which she had seen danced by her father\u2019s tenants in [Dorsetshire] in the old days. As for Mr. and Mrs. Elliot, they ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3134228,
+          51.1251275
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Dover",
+        "query_name": "Dover, Kent, UK",
+        "matched_address": "Dover, Kent, England, CT16 1NB, United Kingdom",
+        "quote_count": 1,
+        "context": "... of loathing; directly you saw thebrown crescent of houses above [Dover] the same thing came over you. But unfortunately St. John added, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7381437,
+          51.0493286
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Dresden",
+        "query_name": "Dresden, Germany",
+        "matched_address": "Dresden, Sachsen, Deutschland",
+        "quote_count": 1,
+        "context": "... she had meant Rachel to be surprised. \u201cWhen I went to [Dresden] six-and-twenty years ago,\u201d she said, \u201ca certain friend of mine announced ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2649062,
+          52.5310214
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "England",
+        "query_name": "England, UK",
+        "matched_address": "England, United Kingdom",
+        "quote_count": 36,
+        "context": "... difficulties to contend with, he continued with the Romans, passed to [England] and the right method, which speedily became the wrong method, and ...\n\n---\n\n... viciously dropping another bread pellet upon the heap. \u201cThe roads of [England] are mended with pebbles! \u2018With the first heavy rainfall,\u2019 I\u2019ve told ...\n\n---\n\n... trotting in to the foam all along the coasts of [England] and scooping up buckets full of water. They saw white sails ...\n\n---\n\n... people in ships, however, took an equally singular view of [England]. Not only did it appear to them to be an island, ...\n\n---\n\n... of sight of land, it became plain that the people of [England] were completely mute. The disease attacked other parts of the earth; ...\n\n---\n\n... my grave before a woman has the right to vote in [England]. That\u2019s all I say.\u201d The solemnity of her husband\u2019s assertion made ...\n\n---\n\n... beneath his waistcoat. \u201cD\u2019you know, Dick, I can\u2019t help thinking of [England] said his wife meditatively, leaning her head against his chest. \u201cBeing ...\n\n---\n\n... was giving Mrs. Dalloway his views upon the present state of [England] when the breakfast bell rung so imperiously that she had to ...\n\n---\n\n... when they were planning where to spend the winter out of [England] seemed too good to be missed. For these reasons she determined ...\n\n---\n\n... me,\u201d she added, \u201cthere is no colour like it in [England] adopted, indeed, a condescending tone towards that poor island, which was ...\n\n---\n\n... in it!\u201d Out here it seemed as though the people of [England] must be shaped in the body like the kings and queens, ...\n\n---\n\n... it would be quite necessary in time of war, and in [England] we were terribly behind-hand. \u201cIf I were a young fellow,\u201d she ...\n\n---\n\n... one in this room. You are the most distinguished man in [England] aren\u2019t you?\u201d she asked shyly. \u201cOne of the three,\u201d he corrected. Helen ...\n\n---\n\n... what he saidthe other day; they\u2019re the cleverest people in [England]. But\u2014you ought to take him in hand,\u201d he added. \u201cThere\u2019s a ...\n\n---\n\n... in a less abstract form. \u201cI hear there are dreadful accounts from [England] about the rats,\u201d she said. \u201cA sister-in-law, who lives at Norwich, ...\n\n---\n\n... of course, he would throw up his place, come back to [England] and what were they to do with him this time? The ...\n\n---\n\n... a sensation which is given by no view, however extended, in [England] the villages and the hills there having names, and the farthest ...\n\n---\n\n... wonderful. He threw a pebble next. There was scarcely any sound. \u201cBut [England],\" Rachel murmured in the absorbed tone of one whose eyes are ...\n\n---\n\n... of April\u2014the same day as it is here. It\u2019s spring in [England]. The ground is rather damp. However, I cross the road and ...\n\n---\n\n... inevitably split into many other ties attached to different parts of [England] and sometimes these alliances seemed cynically fragile, and sometimes painfully acute, ...\n\n---\n\n... wearing a calm, bright look upon its surface. Letters came from [England] letters came from Willoughby, and the days accumulated their small events ...\n\n---\n\n... pound energetically up the staircase, as though the middle classes of [England] were in pursuit. She did not stop until she had slammed ...\n\n---\n\n... of old maids as though we were at the seaside in [England]. I want to go up the river and see the natives ...\n\n---\n\n... own bat, and it\u2019snow the biggest of its kind in [England]. You can\u2019 t think what those women are like\u2014and their homes. But ...\n\n---\n\n... theplace\u2014a native village\u2014was certainly well worth seeing before she returned to [England]. Helen murmured ambiguously, and did not commit herself to one answer ...\n\n---\n\n... thirteen children!\u201d \u201cAnd all this going on in the heart of [England] in the nineteenth century!\u201d Mr. Flushing exclaimed, turning to Helen. \u201cI\u2019d treat ...\n\n---\n\n... seeing a picture of a boat upset onthe river in [England] at midday. It was morbid, she knew, to imagine such things; ...\n\n---\n\n... feeling, so that she became very anxious to go back to [England] which was full of people, where she could merely stand in ...\n\n---\n\n... them, he wondered? Then his thoughts turned to their life in [England] thought of England was delightful, for together they would see ...\n\n---\n\n... Then his thoughts turned to their life in England. The thought of [England] was delightful, for together they would see the old things freshly; ...\n\n---\n\n... together they would see the old things freshly; it would be [England] in June, and there would be June nights in the country; ...\n\n---\n\n... entirely from the rest of the world. I want to see [England] there\u2014London there\u2014all sorts of people\u2014why shouldn\u2019t one? why should one be ...\n\n---\n\n... emotion. He had a grasp of facts. Supposing, for instance, that [England] made a sudden move towards some unknown port on the coast ...\n\n---\n\n... salons? Did we ever do anything ofthe same kind in [England] or do you think that there is some reason why we ...\n\n---\n\n... has come in. There\u2019s a bundle of letters for you\u2014letters from [England] of saying, as he meant her to say, that she ...\n\n---\n\n... places,\u201d he said. \u201cPeople will behave as though they were in [England] and they\u2019re not. I\u2019 ve no doubt myself that Miss Vinrace caught ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2501687,
+          55.861155
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Glasgow",
+        "query_name": "Glasgow, Scotland, UK",
+        "matched_address": "Glasgow, Glasgow City, Alba / Scotland, G2 1AL, United Kingdom",
+        "quote_count": 1,
+        "context": "... back of her throat. \u201cEvie writes that George has gone to [Glasgow]. \u2018He finds Mr. Chadbourn so nice to work with, and we ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9877132,
+          38.9953683
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Greece",
+        "query_name": "Greece",
+        "matched_address": "\u0395\u03bb\u03bb\u03ac\u03c2",
+        "quote_count": 2,
+        "context": "... said it was much bigger than Italy, and really nobler than [Greece]. Again, they declared that the natives were strangely beautiful, very big ...\n\n---\n\n... which they lived. There might be prehistoric towns, like those in [Greece] and Asia, standing in open places among the trees, filled with ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5416179,
+          52.2498783
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Holland",
+        "query_name": "Netherlands",
+        "matched_address": "Nederland",
+        "quote_count": 2,
+        "context": "... the table, and she remarked irrelevantly, \u201cThe poor little Queen of [Holland] Newspaper reporters practically, one may say, at her bedroom door!\u201d \u201cWere you ...\n\n---\n\n... at her bedroom door!\u201d \u201cWere you talking of the Queen of [Holland] said the pleasant voice of Miss Allan, who was searching for ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1622074,
+          51.5074889
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Hyde Park",
+        "query_name": "Hyde Park, London, UK",
+        "matched_address": "Hyde Park, Knightsbridge, City of Westminster, Greater London, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... the least adventurous. You might be sitting on green chairs in [Hyde Park]. Are you going to sit there the whole afternoon? Aren\u2019 t you ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6677428,
+          22.3511148
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "India",
+        "query_name": "India",
+        "matched_address": "India",
+        "quote_count": 4,
+        "context": "... the Etruscan vases perhaps; anyhow he had done good work in [India] and there was nothing to regret in his life except the ...\n\n---\n\n... remember arguing until five in the morning with Duffy\u2014now Secretary for [India] round and round those cloisters until we decided it was too ...\n\n---\n\n... but Aunt Clara has a very old cockatoo that came from [India]. Everything in our house,\u201d she exclaimed, \u201ccomes from somewhere! It\u2019s full ...\n\n---\n\n... had told him that the success of our rule in [India] vast country, largely depended upon the strict code of politeness which ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9794599,
+          52.865196
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Ireland",
+        "query_name": "Ireland",
+        "matched_address": "\u00c9ire / Ireland",
+        "quote_count": 2,
+        "context": "... little house in a garden. I had one once in [Ireland]. One could lie in bed in the mornin\u2019 and pick roses ...\n\n---\n\n... old woman without any teeth. You know the poor in [Ireland] lose their teeth after they\u2019re twenty. But you wouldn\u2019t expect a ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.674297,
+          42.6384261
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Italy",
+        "query_name": "Italy",
+        "matched_address": "Italia",
+        "quote_count": 2,
+        "context": "... powers of description, for they said it was much bigger than [Italy] and really nobler than Greece. Again, they declared that the natives ...\n\n---\n\n... and I\u2019ve been in every part of the world, I may [Italy] a dozen times over. .. . But young people always ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1203068,
+          51.5172974
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Kingsway",
+        "query_name": "Kingsway, London, UK",
+        "matched_address": "Kingsway, Seven Dials, Holborn, London Borough of Camden, Greater London, England, WC2B 6AF, United Kingdom",
+        "quote_count": 1,
+        "context": "... this moment,\u201d Terence pondered, \u201cwould be to find myself walking down [Kingsway] by those big placards, you know, and turning into the Strand. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1753808,
+          51.5118427
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Lancaster Gate",
+        "query_name": "Lancaster Gate, London, UK",
+        "matched_address": "Lancaster Gate, Bayswater Road, Paddington, City of Westminster, Greater London, England, W2 2UE, United Kingdom",
+        "quote_count": 1,
+        "context": "... of a house that needed seven servants and a charwoman in [Lancaster Gate] and another with a garden and carriage-horses in Surrey. Susan\u2019s engagement ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5437941,
+          53.7974185
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Leeds",
+        "query_name": "Leeds, West Yorkshire, UK",
+        "matched_address": "Leeds, West Yorkshire, England, LS1 6AL, United Kingdom",
+        "quote_count": 2,
+        "context": "... in her room, somewhere, let us suppose in the suburbs of [Leeds] bent his head to show that he accepted the widow. \u201cIn ...\n\n---\n\n... she meant, for he was the son of a grocer in [Leeds] had started life with a basket on his back, and now, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1365919,
+          38.7077507
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Lisbon",
+        "query_name": "Lisbon, Portugal",
+        "matched_address": "Lisboa, Portugal",
+        "quote_count": 3,
+        "context": "... in Russia, and he was heard of, not so romantically, in [Lisbon]. They had been through France; he had stopped at manufacturing centres ...\n\n---\n\n... or two at Madrid with the pictures. Finally they arrived in [Lisbon] and spent six days which, in a journal privately issued afterwards, ...\n\n---\n\n... Dalloways saw things for themselves. Meanwhile they found themselves stranded in [Lisbon] unable for the moment to lay hands upon the precise vessel ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1277653,
+          51.5074456
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "London",
+        "query_name": "London, UK",
+        "matched_address": "Greater London, England, United Kingdom",
+        "quote_count": 44,
+        "context": "... will have to fidget behind you. In the streets of [London] where beauty goes unregarded, eccentricity must pay the penalty, and it \u2026\n\n---\n\n... which parted them, she only felt at this moment how little [London] had done to make her love it, although thirty of her ...\n\n---\n\n... soon withdrew them from the West End, and plunged them into [London]. It appeared that this was a great manufacturing place, where the ...\n\n---\n\n... all it is the ordinary thing to be poor, and that [London] is the city of innumerable poor people. Startled by this discovery ...\n\n---\n\n... and were soon waving up and down upon the water, [London] having shrunk to two lines of buildings on either side of ...\n\n---\n\n... the river, passing the dark shapes of ships at anchor, and [London] was a swarm of lights with a pale yellow canopy drooping ...\n\n---\n\n... learn that although Mr. Vinrace possessed ten ships, regularly plying between [London] and Buenos Aires, not one of them was bidden to investigate ...\n\n---\n\n... and clear though pale in the early light. They had left [London] sitting on its mud. A very thin line of shadow tapered ...\n\n---\n\n... Ambrose?\u201d \u201cI gather that he was a Cambridge don; lives in [London] now, and edits classics.\u201d \u201cDid you ever see such a set of ...\n\n---\n\n... now I seemed to see it. It\u2019s what one means by [London] the continuity,\u201d said Richard sententiously. A vision of English history, King ...\n\n---\n\n... bent his head to show that he accepted the widow. \u201cIn [London] you\u2019re spending your life, talking, writing things, getting bills through, missing ...\n\n---\n\n... roads? You feel that all the time when you walk about [London] and when you turn on a tap and the water ...\n\n---\n\n... seemed to be repeated. \u201cD\u2019you suppose we shall ever meet in [London] said Ridley ironically. \u201cYou\u2019ll have forgotten all about me by the ...\n\n---\n\n... get home. I\u2019ve half a mind to rent a house in [London] leaving my sisters at Richmond, and take her to see one ...\n\n---\n\n... The sight fulfilled the same purpose as an orchestra in a [London] restaurant, and silence had its setting. William Pepper observed it for ...\n\n---\n\n... obsequiously. She went on to deride the islanders themselves. Rumours of [London] all in a ferment over a General Election had reached them ...\n\n---\n\n... herself very fond of the same thing. They would live in [London] perhaps have acottage in the country near Susan\u2019s family, for ...\n\n---\n\n... my advice.\u201d The Ambroses had not lived for many years in [London] without knowing something of a good many people, by name at ...\n\n---\n\n... amused by Ridley\u2019s expression of startled disapproval. \u201cThere\u2019s a clever man in [London] called John who paints ever so much better than the old ...\n\n---\n\n... she said. He pressed her for her reasons. \u201cI think you\u2019d enjoy [London] more,\u201d she said. It did not seem a very subtle reason, ...\n\n---\n\n... and the Thames washed the roots of the city of [London] thoughts had followed some such course as this, for the ...\n\n---\n\n... then we dined out; sometimes I went to a dance in [London] but that was difficult because of getting back. The people we ...\n\n---\n\n... to the open place where you can see the whole of [London] beneath you on a clear day. Hampstead Church spire there, Westminster ...\n\n---\n\n... about here. There\u2019s generally a haze over the low parts of [London] but it\u2019s often blue over the park when London\u2019s in ...\n\n---\n\n... of London; but it\u2019s often blue over the park when [London] in amist. It\u2019s the open place that the balloons cross ...\n\n---\n\n... But the trousers\u2014they\u2019re not so good. Well, he goes up to [London] gets into good society, owing to an early-morning adventure on the ...\n\n---\n\n... which little Spanish boys play tothe games little boys in [London] streets play, observing that very small things do influence people, particularly ...\n\n---\n\n... \u2019em cheap. And we shall sell \u2019em to smart women in [London] she chuckled, as though the thought of these ladies and their ...\n\n---\n\n... to explain with animation. \u201cI belong to a club in [London]. It meets every Saturday, so it\u2019s called the Saturday Club. We\u2019re ...\n\n---\n\n... continued. A vision of walking with her through the streets of [London] came before his eyes. \u201cWe will go for walks together,\u201d he ...\n\n---\n\n... you,\u201d Helen replied. \u201cBut then\u2014one knows so little.\u201d \u201cWe shall live in [London] he continued, \u201cand\u2014\u201d With one voice they suddenly enquired whether she ...\n\n---\n\n... be married in the autumn probably and hope to live in [London] where we hope you will come and see us when ...\n\n---\n\n... so on\u2014I\u2019 ll skip the descriptions). . . . \u2018But in [London] the boy\u2019s birth, all was changed. Betty was an admirable ...\n\n---\n\n... of the traffic humming in his ears, and the foggy [London] sky slung tragically across his mind . . . he found ...\n\n---\n\n... and the dusk, and the rain falling against the windows. \u201cBut [London], London\u2019s the place,\u201d Terence continued. They looked together at the carpet, ...\n\n---\n\n... the dusk, and the rain falling against the windows. \u201cBut London, [London] the place,\u201d Terence continued. They looked together at the carpet, as ...\n\n---\n\n... place,\u201d Terence continued. They looked together at the carpet, as though [London] itself were to be seen there lying on the floor, with ...\n\n---\n\n... passion for Handel. Well, Rachel,\u201d he concluded, dismissing the vision of [London] \u201cwe shall be doing that together in six weeks\u2019 time, and ...\n\n---\n\n... a year and perfect freedom,\u201d he replied. \u201cHow many people in [London] d\u2019you  think have that?\u201d \u201cAnd now you\u2019ve spoilt it,\u201d she complained. ...\n\n---\n\n... from the rest of the world. I want to see England [London] there\u2014all sorts of people\u2014why shouldn\u2019t one? why should one be shut ...\n\n---\n\n... a very sweet-looking woman, but it was one of those dreadful [London] crushes, where you don\u2019t talk,\u2014you only look at each other,\u2014and although ...\n\n---\n\n... so dull was mainly because gentlemen will not dress: even in [London] she stated, it struck her very much how people don\u2019 t think ...\n\n---\n\n... in the evening, and of course if they don\u2019 t dress in [London] they won\u2019t dress in the country. It was reallyquite a ...\n\n---\n\n... he could tolerate was the newspaper, which with its news of [London] and the movements of real people who were giving dinner-parties and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.703507,
+          40.416782
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Madrid",
+        "query_name": "Madrid, Spain",
+        "matched_address": "Madrid, Comunidad de Madrid, Espa\u00f1a",
+        "quote_count": 1,
+        "context": "... Mrs. Dalloway had then insisted upon a day or two at [Madrid] with the pictures. Finally they arrived in Lisbon and spent six ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2324547,
+          53.4424618
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Manchester",
+        "query_name": "Manchester, UK",
+        "matched_address": "Manchester, Greater Manchester, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... between Arthur and Susan. There\u2019s a young female lately arrived from [Manchester]. A very good thing if it were broken off, in my ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3819699,
+          51.3878174
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Margate",
+        "query_name": "Margate, Kent, UK",
+        "matched_address": "Margate, Thanet, Kent, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... sitting at the end of the table, and going off to [Margate] for a fortnight\u2014I assure you I know heaps like that\u2014well, they ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.86662,
+          45.93699
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Monte Rosa",
+        "query_name": "Monte Rosa, Italy/Switzerland",
+        "matched_address": "Monte Rosa, Valais, Switzerland / Piedmont & Aosta Valley, Italy",
+        "quote_count": 1,
+        "context": "... if the weather is fine, and to make the ascent of [Monte Rosa]. It will take some time, but the view should be magnificent. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.3702669,
+          28.3347935
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Morocco",
+        "query_name": "Morocco",
+        "matched_address": "Maroc \u2d4d\u2d4e\u2d56\u2d54\u2d49\u2d31 \u0627\u0644\u0645\u063a\u0631\u0628",
+        "quote_count": 1,
+        "context": "... a sudden move towards some unknown port on the coast of [Morocco]. St. John knew what was at the back of it, and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6063916,
+          55.625578
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Moscow",
+        "query_name": "Moscow, Russia",
+        "matched_address": "\u041c\u043e\u0441\u043a\u0432\u0430, \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0444\u0435\u0434\u0435\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u043e\u043a\u0440\u0443\u0433, \u0420\u043e\u0441\u0441\u0438\u044f",
+        "quote_count": 2,
+        "context": "... from a friend of minewhose brother is in business in [Moscow]. They want me to stay with them, and as they\u2019re in ...\n\n---\n\n... and told you when I get back? I\u2019 m going to Moscow; I\u2019ll write from [Moscow]\". But Mr. Perrott persisted. \u201cYou cannot give me any kind of idea. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.633,
+          50.879
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "New Forest",
+        "query_name": "New Forest, Hampshire, UK",
+        "matched_address": "New Forest district, Hampshire, England, UK",
+        "quote_count": 1,
+        "context": "... he tells me, and he takes her for walking tours in the [New Forest] . . . Pepper!\u201d he cried, rapping on the window. \u201cGo ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "New York",
+        "query_name": "New York City, New York, US",
+        "matched_address": "New York, United States",
+        "quote_count": 1,
+        "context": "... been looking at, and this the very picture, a picture of [New York] by lamplight. How odd it seemed\u2014nothing had changed. By degrees a certain ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.8344077,
+          -41.5000831
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "New Zealand",
+        "query_name": "New Zealand",
+        "matched_address": "New Zealand / Aotearoa",
+        "quote_count": 1,
+        "context": "... her news of the failure of last year\u2019s fruit crop [New Zealand] which was a serious matter, for Hubert, her only brother, made ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0,
+          52.666667
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Norfolk",
+        "query_name": "Norfolk, UK",
+        "matched_address": "Norfolk, England, United Kingdom",
+        "quote_count": 3,
+        "context": "... son of the Reverend Sidney Hirst, vicar of GreatWappyng in [Norfolk]. Oh, I got scholarships everywhere\u2014Westminster\u2014King\u2019s. I'm now a fellow of King\u2019s. ...\n\n---\n\n... which we are not. My father, who is a clergyman in [Norfolk] says that there is hardly a squire in the country who ...\n\n---\n\n... blood in me\u2014as a matter of fact we\u2019ve been in [Norfolk] of Hirstbourne Hall, for three centuries at least. It must ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.865913,
+          52.3106138
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Northamptonshire",
+        "query_name": "Northamptonshire, UK",
+        "matched_address": "Northamptonshire, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... fanatic\u2014the result ofthe way she was brought up, down in [Northamptonshire] never seeing asoul. Have you any aunts?\u201d \u201cI live with them,\u201d ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2923954,
+          52.6285576
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Norwich",
+        "query_name": "Norwich, Norfolk, UK",
+        "matched_address": "Norwich, Norfolk, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... England about the rats,\u201d she said. \u201cA sister-in-law, who lives at [Norwich] tells me it has been quite unsafe to order poultry. The ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2578499,
+          51.7520131
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Oxford",
+        "query_name": "Oxford, UK",
+        "matched_address": "Oxford, Oxfordshire, England, United Kingdom",
+        "quote_count": 2,
+        "context": "... just like everybody else, if they hadn\u2019 t got swallowed up by [Oxford] or Cambridge or some such place, and been made cranks ...\n\n---\n\n... old Truefit,\u201d said Mr. Elliot. \u201cHe has a son at [Oxford]. I\u2019ve often stayed with them. It\u2019s a lovely old Jacobean house. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.25,
+          51.833333
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Oxfordshire",
+        "query_name": "Oxfordshire, UK",
+        "matched_address": "Oxfordshire, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... Elliot, speaking rather louder than usual. \u201cBut it\u2019s so difficult after [Oxfordshire] there are so many trees. The light\u2019s so strong here. ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3483915,
+          48.8534951
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Paris",
+        "query_name": "Paris, France",
+        "matched_address": "Paris, \u00cele-de-France, France m\u00e9tropolitaine, France",
+        "quote_count": 1,
+        "context": "... on the horizon, scarcely thick enough to stand the burden of [Paris] which nevertheless rested upon it. They were free of roads, free ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1272271,
+          51.5010507
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Parliament Square",
+        "query_name": "Parliament Square, London, UK",
+        "matched_address": "Parliament Square, Westminster, Millbank, City of Westminster, Greater London, England, SW1A 2DL, United Kingdom",
+        "quote_count": 1,
+        "context": "... Mr. Perrott was standing in the attitude of a statesman in [Parliament Square] stretching an arm of stone towards the view. A little to ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1586551,
+          59.9606739
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Petersburg",
+        "query_name": "Saint Petersburg, Russia",
+        "matched_address": "\u0421\u0430\u043d\u043a\u0442-\u041f\u0435\u0442\u0435\u0440\u0431\u0443\u0440\u0433, \u0421\u0435\u0432\u0435\u0440\u043e-\u0417\u0430\u043f\u0430\u0434\u043d\u044b\u0439 \u0444\u0435\u0434\u0435\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u043e\u043a\u0440\u0443\u0433, \u0420\u043e\u0441\u0441\u0438\u044f",
+        "quote_count": 1,
+        "context": "... would have done better. \u201cExpect to hear of me next in [Petersburg] or Teheran,\u201d he had said, turning to wave farewell from the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1353519,
+          39.6621648
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Portugal",
+        "query_name": "Portugal",
+        "matched_address": "Portugal",
+        "quote_count": 1,
+        "context": "... and drew Rachel\u2019s arm within hers. \u201cLook, look! How exquisite!\u201d The shores of [Portugal] were beginning to lose their substance; but the land was still ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3076394,
+          51.4405529
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Richmond",
+        "query_name": "Richmond upon Thames, London, Uk",
+        "matched_address": "London Borough of Richmond upon Thames, Greater London, England, United Kingdom",
+        "quote_count": 9,
+        "context": "... the sake of the air in a comfortable house in [Richmond]. She was of course brought up with excessive care, which as ...\n\n---\n\n... never been to school, and you live\u2014?\u201d \u201cWith my aunts at [Richmond] see, my aunts like the Park. They like the quiet.\u201d \u201cAnd ...\n\n---\n\n... kept her happy, and we lead a very quiet life at [Richmond]. I should like her to begin to see more people. I ...\n\n---\n\n... small, rather pale women,\u201d she began, \u201cvery clean. We live in [Richmond]. They have an old dog, too, who will only eat the ...\n\n---\n\n... played the piano, had no brothers or sisters, and lived at [Richmond] with aunts, her mother being dead. \u201cNext,\u201d said Hirst, having taken in ...\n\n---\n\n... She then realised that while she had been thinking of [Richmond] eyes had never left her face. The knowledge of this ...\n\n---\n\n... there\u2019s a sort of beauty in it\u2014there they are at [Richmond] at thisvery moment building things up. They\u2019re all wrong, perhaps, ...\n\n---\n\n... intimate because they shared the knowledge of what eight o\u2019clock in [Richmond] meant. Terence walked in front, for there was not room for ...\n\n---\n\n... each other, and Terence and Rachel as they sat talking about [Richmond] and Evelyn and Perrott as they strolled about, imagining that they ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3567578,
+          51.425637
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Richmond High Street",
+        "query_name": "Richmond High Street, Richmond, UK",
+        "matched_address": "Body First UK, 38, High Street, Hampton Hill, London Borough of Richmond upon Thames, Greater London, England, TW12 1JE, United Kingdom",
+        "quote_count": 1,
+        "context": "... in common; for the mammoths who pastured in the fields of [Richmond High Street] had turned into paving stones and boxes full of ribbon, and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.274735,
+          51.4385116
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Richmond Park",
+        "query_name": "Richmond Park, London, UK",
+        "matched_address": "Richmond Park, London Borough of Richmond upon Thames, Greater London, England, United Kingdom",
+        "quote_count": 2,
+        "context": "... was a subject that lasted her hundreds of morning walks round [Richmond Park] and blotted out the trees and the people and the deer. ...\n\n---\n\n... been saying about her father and her aunts and walks in [Richmond Park] and what they did from hour to hour, was merely on ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Russia",
+        "query_name": "Russia",
+        "matched_address": "\u0420\u043e\u0441\u0441\u0438\u044f",
+        "quote_count": 1,
+        "context": "... had broken out in the East, there was cholera in [Russia] and he was heard of, not so romantically, in Lisbon. They ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.4682453,
+          -1.45056
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Santa Marina",
+        "query_name": "Bel\u00e9m, Par\u00e1, Brazil",
+        "matched_address": "Bel\u00e9m, Par\u00e1, Regi\u00e3o Norte, Brasil",
+        "quote_count": 5,
+        "context": "... of strolling through the town after dark. The social life of [Santa Marina] was carried on almost entirely by lamp-light, which the warmth of ...\n\n---\n\n... and the sun shone upon the windows of the hotel at [Santa Marina] until they were uncurtained, and the gong blaring all through the ...\n\n---\n\n... without Mr. Venning it was necessary, when Mr. Perrott came to [Santa Marina] about a Company, for Mr. Venning to come too. He was ...\n\n---\n\n... came from England left a few people on the shores of [Santa Marina] who drove up tothe hotel. The fact that the Ambroses ...\n\n---\n\n... explorers, or merchants, marching orsailing, but making no settlement. By leaving [Santa Marina] early in the morning, driving twenty miles and riding eight, the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1140518,
+          56.7861112
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Scotland",
+        "query_name": "Scotland, UK",
+        "matched_address": "Alba / Scotland, United Kingdom",
+        "quote_count": 1,
+        "context": "... brick announcing the hours at which certain ships would sail for [Scotland], Mrs. Ambrose did her best to find information. From a world ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1831368,
+          51.4955817
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "South Kensington",
+        "query_name": "South Kensington, London, UK",
+        "matched_address": "South Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, SW7 4SD, United Kingdom",
+        "quote_count": 2,
+        "context": "... the image of a vast machine, such as one sees at [South Kensington] thumping, thumping, thumping. The attempt at communication had been a failure. \u201cWe ...\n\n---\n\n... clerks in tail coats; and then\u2014any number of dressmakers. People from [South Kensington] drive up in a hired fly; officials have a pair of ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8379791,
+          39.3260685
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Spain",
+        "query_name": "Spain",
+        "matched_address": "Espa\u00f1a",
+        "quote_count": 2,
+        "context": "... been shown over works, and noted facts in a pocket-book. In [Spain] he and Mrs. Dalloway had mounted mules, for they wished to ...\n\n---\n\n... newspapers, so that Richard will have a real holiday this time. [Spain] wasn\u2019 t a holiday. . . . \u201cYou coward!\u201d said Richard, almost ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3414524,
+          51.2715316
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Surrey",
+        "query_name": "Surrey, Uk",
+        "matched_address": "Surrey, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... in Lancaster Gate, and another with a garden and carriage-horses in [Surrey]. Susan\u2019s engagement relieved her of theone great anxiety of her ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2319736,
+          46.7985624
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Switzerland",
+        "query_name": "Switzerland",
+        "matched_address": "Schweiz / Suisse / Svizzera / Svizra",
+        "quote_count": 1,
+        "context": "... At first they had been very happy. The walking tour in [Switzerland] had been a time of jolly companionship and stimulating revelations for ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.781404,
+          51.5575525
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Thames",
+        "query_name": "River Thames, UK",
+        "matched_address": "River Thames, England, United Kingdom",
+        "quote_count": 2,
+        "context": "... that flowed up to the mouth of the Thames; and the [Thames] washed the roots of the city of London. Hewet\u2019s thoughts had ...\n\n---\n\n... eyes, and found herself walking through a tunnel under the [Thames] there were little deformed women sitting in archways playing cards, while ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5211361,
+          50.4652392
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Torquay",
+        "query_name": "Torquay, Devon, UK",
+        "matched_address": "Torquay, Torbay, Devon and Torbay, England, TQ1 1TR, United Kingdom",
+        "quote_count": 1,
+        "context": "... hearing from Tottie HallGreen. . . . Muriel is in [Torquay] enjoying herself greatly at dances. She isgoing to show her ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0753665,
+          51.5055158
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Tower Bridge",
+        "query_name": "Tower Bridge, London, UK",
+        "matched_address": "Tower Bridge, Tower Bridge Approach, East Smithfield, Tower Hill, Wapping, London Borough of Tower Hamlets, Greater London, England, E1W 1LE, United Kingdom",
+        "quote_count": 1,
+        "context": "... Rotherhithe. \u201cThey want bridges now,\u201d he said, indicating the monstrous outline [Tower Bridge]. Mournfully Helen regarded him, who was putting water between her and ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4816672,
+          51.5449509
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Uxbridge",
+        "query_name": "Uxbridge, London, UK",
+        "matched_address": "Uxbridge, Greater London, England, UB8 1SB, United Kingdom",
+        "quote_count": 1,
+        "context": "... small birds, for which he sets traps in the fields near [Uxbridge]. They\u2019re scholars, both of them. I know one or two wretched ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3345898,
+          45.4371908
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Venice",
+        "query_name": "Venice, Italy",
+        "matched_address": "Venezia, Veneto, 30121-30176, Italia",
+        "quote_count": 1,
+        "context": "... \u201cI spent six weeks on my honeymoon in having typhoid at [Venice] she continued. \u201cBut even so, I look back upon them as ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0906603,
+          51.4901142
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Walworth",
+        "query_name": "Walworth, London, UK",
+        "matched_address": "Walworth, London Borough of Southwark, Greater London, England, SE17 1EW, United Kingdom",
+        "quote_count": 2,
+        "context": "... of her nose. We talk\u2014oh yes, it\u2019s Aunt Lucy\u2019s afternoon at [Walworth] so we're rather quick over luncheon. She goes off. She has ...\n\n---\n\n... very real.\u201d She reviewed their little journeys to and fro, to [Walworth] to charwomen with bad legs, to meetings for this and that, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1139812,
+          51.5030015
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Waterloo",
+        "query_name": "Waterloo, London, UK",
+        "matched_address": "Waterloo, Waterloo Social Sidings, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 7NJ, United Kingdom",
+        "quote_count": 1,
+        "context": "... generalship, Hirst? What more did Wellington do on the field of [Waterloo]. It\u2019s like counting the number of pebbles of a path, tedious ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.112801,
+          51.5028379
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Waterloo Bridge",
+        "query_name": "Waterloo Bridge, London, UK",
+        "matched_address": "London Waterloo, The Balcony, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8SW, United Kingdom",
+        "quote_count": 3,
+        "context": "... her be. Some one is always looking into the river near [Waterloo Bridge]; a couple will stand there talking for half an hour on \u2026\n\n---\n\n... chimneys on the other bank. She saw also the arches of [Waterloo Bridge] and the carts moving across them, like the line of animals ...\n\n---\n\n... turning into the Strand. Perhaps I might go and look over [Waterloo Bridge] for a moment. Then I\u2019d go along the Strandpast the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1265398,
+          51.5004439
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Westminster",
+        "query_name": "Westminster, London, UK",
+        "matched_address": "Westminster, Millbank, City of Westminster, Greater London, England, SW1P 3JX, United Kingdom",
+        "quote_count": 3,
+        "context": "... they pass on. Sometimes the flats and churches and hotels of [Westminster] are like the outlines of Constantinople in a mist; sometimes the ...\n\n---\n\n... for the Irish members had been brawling three weeks ago at [Westminster] over a question of naval efficiency. After a disturbed paragraph or ...\n\n---\n\n... and read, \u201cA lady was walking yesterday in the streets of [Westminster] when she perceived a cat in the window of a deserted ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1394181,
+          51.4958266
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Westminster Cathedral",
+        "query_name": "Westminster Cathedral, London, UK",
+        "matched_address": "Westminster Cathedral, Francis Street, Westminster, Victoria, City of Westminster, Greater London, England, SW1P 1QW, United Kingdom",
+        "quote_count": 1,
+        "context": "... London beneath you on a clear day. Hampstead Church spire there, [Westminster Cathedral] over there, and factory chimneys about here. There\u2019s generally a haze ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9032487,
+          51.324162
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Wiltshire",
+        "query_name": "Wiltshire, UK",
+        "matched_address": "Wiltshire, England, United Kingdom",
+        "quote_count": 2,
+        "context": "... and was just remarking that they were having hot weather in [Wiltshire] too, when Mr. Venning asked whether he might join them. \u201cIt\u2019s so ...\n\n---\n\n... other\u2019s letters. The big slashing manuscripts of hockey-playing young women in [Wiltshire] lay on Arthur\u2019s knee, while Susan deciphered tight little legal hands ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3131692,
+          51.0612766
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Winchester",
+        "query_name": "Winchester, Hampshire, UK",
+        "matched_address": "Winchester, Hampshire, England, SO23 9LF, United Kingdom",
+        "quote_count": 1,
+        "context": "... keep to the facts,\u201d Hirst put in. \u201cI was educated at [Winchester] and Cambridge, which I had to leave after a time. I ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5341236,
+          51.5070563
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "Windsor",
+        "query_name": "Windsor, Berkshire, UK",
+        "matched_address": "Windsor House Stables, Upper Lambourn, Lambourn, West Berkshire, England, United Kingdom",
+        "quote_count": 1,
+        "context": "... rose and leant over the rail. \u201cIt might be Arundel or [Windsor],\" Mr. Flushing continued, \u201cif you cut down that bush with the ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0214846,
+          51.4894053
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "the Deptford Road",
+        "query_name": "Deptford Road, London, UK",
+        "matched_address": "Deptford Ferry Road, Millwall, Isle of Dogs, London Borough of Tower Hamlets, Greater London, England, E14 3RQ, United Kingdom",
+        "quote_count": 2,
+        "context": "... and her emotion. \u201cLillah runs a home for inebriate women in [the Deptford Road] she continued. \u201cShe started it, managed it, did everything off her ...\n\n---\n\n... conceived an equal dislike for Lillah Harrison and her work in [the Deptford Road] and for Evelyn M. and her profusion of love affairs. \u201cI play,\u201d ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3115607,
+          51.3963651
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "the Portsmouth Road",
+        "query_name": "Portsmouth Road, UK",
+        "matched_address": "Portsmouth Road, Seething Wells, Surbiton, Royal Borough of Kingston upon Thames, Greater London, England, KT6 4HR, United Kingdom",
+        "quote_count": 1,
+        "context": "... usual, and in talking they quarrelled. They quarrelled about a road, [the Portsmouth Road]. St. John said that it is macadamised where it passes Hindhead, ..."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1255974,
+          51.5128988
+        ]
+      },
+      "properties": {
+        "novel": "The Voyage Out",
+        "place": "the West End",
+        "query_name": "West End, London, UK",
+        "matched_address": "West End, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2H 9QB, United Kingdom",
+        "quote_count": 1,
+        "context": "... by trotting steadily along the same road, soon withdrew them from [the West End] and plunged them into London. It appeared that this was a \u2026"
+      }
+    }
+  ]
+}
